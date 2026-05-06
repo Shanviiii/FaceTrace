@@ -1,0 +1,113 @@
+.tloc { padding: 48px 0 80px; }
+.tloc__header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 28px; flex-wrap: wrap; gap: 16px; }
+
+.tloc__search {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 16px; margin-bottom: 20px;
+}
+.tloc__search-icon { font-size: 16px; color: var(--cyan); flex-shrink: 0; }
+.tloc__search-input {
+  flex: 1; background: transparent; border: none;
+  color: var(--text-primary); font-size: 13px;
+  font-family: var(--font-body);
+}
+.tloc__search-input::placeholder { color: var(--text-muted); }
+.tloc__clear {
+  background: none; border: none; color: var(--text-muted);
+  font-size: 12px; cursor: pointer; padding: 4px 8px;
+  border-radius: var(--radius-sm); transition: all var(--transition);
+}
+.tloc__clear:hover { background: var(--red-dim); color: var(--red); }
+.tloc__search-btn { flex-shrink: 0; padding: 8px 18px; font-size: 11px; letter-spacing: 0.08em; }
+
+.tloc__filter-info {
+  font-size: 11px; color: var(--cyan); letter-spacing: 0.08em;
+  margin-bottom: 20px; padding: 10px 16px;
+  background: var(--cyan-dim); border: 1px solid rgba(0,212,255,0.2);
+  border-radius: var(--radius-md);
+}
+
+.tloc__summary {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 14px; margin-bottom: 24px;
+}
+.tloc__stat { padding: 18px 20px; }
+.tloc__stat-val {
+  font-family: var(--font-display); font-size: 28px; font-weight: 700;
+  color: var(--cyan); letter-spacing: -0.5px;
+}
+.tloc__stat-label {
+  font-family: var(--font-display); font-size: 9px; font-weight: 700;
+  color: var(--text-muted); letter-spacing: 0.12em; margin-top: 4px;
+}
+
+.tloc__loading, .tloc__error {
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; padding: 80px; gap: 16px;
+  color: var(--text-secondary);
+}
+
+.tloc__list { display: flex; flex-direction: column; gap: 10px; }
+
+/* ── Location Card ── */
+.lcard {
+  display: flex; align-items: stretch; gap: 0;
+  padding: 0; overflow: hidden;
+}
+.lcard__index {
+  width: 52px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 10px; color: var(--text-muted);
+  border-right: 1px solid var(--border);
+  background: var(--bg-surface);
+  writing-mode: vertical-rl;
+  letter-spacing: 0.1em;
+}
+.lcard__body { flex: 1; padding: 18px 20px; }
+
+.lcard__top {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; margin-bottom: 14px; flex-wrap: wrap; gap: 10px;
+}
+.lcard__name {
+  font-family: var(--font-display); font-size: 16px; font-weight: 700;
+  color: var(--text-bright); letter-spacing: 0.03em;
+}
+.lcard__aadhaar { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+.lcard__date { text-align: right; }
+.lcard__date-main { font-family: var(--font-display); font-size: 14px; font-weight: 700; color: var(--cyan); }
+.lcard__date-time  { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+.lcard__grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 14px; margin-bottom: 14px;
+}
+.lcard__loc-item { display: flex; align-items: flex-start; gap: 8px; }
+.lcard__loc-icon  { font-size: 12px; color: var(--cyan); flex-shrink: 0; margin-top: 2px; }
+.lcard__loc-label { font-family: var(--font-display); font-size: 9px; font-weight: 700; color: var(--text-muted); letter-spacing: 0.1em; }
+.lcard__loc-value { font-size: 12px; color: var(--text-secondary); margin-top: 2px; font-weight: 500; }
+
+.lcard__maps-btn {
+  display: inline-flex; align-items: center;
+  font-family: var(--font-display); font-size: 11px; font-weight: 700;
+  color: var(--cyan); letter-spacing: 0.08em;
+  padding: 6px 14px;
+  background: var(--cyan-dim); border: 1px solid rgba(0,212,255,0.2);
+  border-radius: var(--radius-sm);
+  text-decoration: none; transition: all var(--transition);
+}
+.lcard__maps-btn:hover {
+  background: var(--cyan); color: var(--bg-base);
+  box-shadow: 0 0 12px var(--cyan-glow);
+}
+
+@media (max-width: 900px) {
+  .tloc__summary { grid-template-columns: repeat(2, 1fr); }
+  .lcard__grid   { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .tloc__summary { grid-template-columns: 1fr 1fr; }
+  .lcard__index  { display: none; }
+  .lcard__grid   { grid-template-columns: 1fr 1fr; }
+}

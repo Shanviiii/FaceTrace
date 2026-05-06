@@ -1,0 +1,158 @@
+/* ── Login ── */
+.admin__login-wrap {
+  min-height: 80vh; display: flex;
+  align-items: center; justify-content: center; padding: 24px;
+}
+.admin__login-box {
+  background: var(--bg-card, white);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  padding: 40px; width: 100%; max-width: 400px; text-align: center;
+}
+.admin__login-icon  { font-size: 48px; margin-bottom: 16px; }
+.admin__login-title { font-family: var(--font-display,'Rajdhani',sans-serif); font-size: 24px; font-weight: 700; color: var(--text-bright, #0f172a); margin-bottom: 8px; letter-spacing: 0.05em; }
+.admin__login-sub   { font-size: 13px; color: var(--text-secondary, #64748b); margin-bottom: 28px; }
+.admin__login-form  { text-align: left; display: flex; flex-direction: column; gap: 16px; }
+.admin__login-error { padding: 10px 14px; background: var(--red-dim, #fee2e2); border: 1px solid rgba(255,59,92,0.3); border-radius: 8px; font-size: 13px; color: var(--red, #dc2626); }
+.admin__login-btn   { width: 100%; justify-content: center; padding: 12px; font-size: 14px; letter-spacing: 0.05em; }
+
+/* ── Admin Dashboard ── */
+.admin { padding: 48px 0 80px; }
+
+.admin__header {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; margin-bottom: 28px;
+  flex-wrap: wrap; gap: 16px;
+}
+.admin__header-right { display: flex; gap: 10px; }
+
+/* ── Filters ── */
+.admin__filters { display: flex; gap: 8px; margin-bottom: 24px; flex-wrap: wrap; }
+.admin__filter-btn {
+  padding: 7px 18px; border-radius: 999px;
+  font-family: var(--font-display,'Rajdhani',sans-serif);
+  font-size: 12px; font-weight: 700; letter-spacing: 0.08em;
+  background: var(--bg-surface, white);
+  border: 1.5px solid var(--border, #e2e8f0);
+  color: var(--text-secondary, #64748b);
+  cursor: pointer; transition: all 0.2s ease;
+}
+.admin__filter-btn:hover { border-color: var(--cyan, #3b82f6); color: var(--cyan, #2563eb); }
+.admin__filter-btn.active { background: var(--cyan, #2563eb); border-color: var(--cyan, #2563eb); color: white; }
+
+/* ── Loading ── */
+.admin__loading { display: flex; justify-content: center; padding: 80px; }
+
+/* ── Request Cards ── */
+.admin__list { display: flex; flex-direction: column; gap: 14px; }
+.admin__card { padding: 22px 24px; }
+
+.admin__card-header {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; margin-bottom: 16px;
+  flex-wrap: wrap; gap: 10px;
+}
+.admin__card-left { display: flex; flex-direction: column; gap: 3px; }
+.admin__person-name { font-family: var(--font-display,'Rajdhani',sans-serif); font-size: 18px; font-weight: 700; color: var(--text-bright, #0f172a); letter-spacing: 0.03em; }
+.admin__aadhaar { font-size: 12px; color: var(--text-muted, #94a3b8); }
+.admin__card-badges { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+.admin__req-status, .admin__req-type {
+  padding: 4px 12px; border-radius: 999px;
+  font-size: 11px; font-weight: 700;
+  font-family: var(--font-display,'Rajdhani',sans-serif);
+  letter-spacing: 0.06em;
+}
+
+/* ── Requester Info ── */
+.admin__requester-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 12px; margin-bottom: 14px;
+  padding: 14px 16px;
+  background: var(--bg-surface, #f8fafc);
+  border-radius: 8px;
+  border: 1px solid var(--border, #f1f5f9);
+}
+.admin__req-info  { display: flex; flex-direction: column; gap: 3px; }
+.admin__req-label { font-size: 10px; font-weight: 700; color: var(--text-muted, #94a3b8); text-transform: uppercase; letter-spacing: 0.08em; font-family: var(--font-display,'Rajdhani',sans-serif); }
+.admin__req-value { font-size: 13px; color: var(--text-secondary, #334155); font-weight: 500; }
+
+/* ── Notes ── */
+.admin__note {
+  display: flex; align-items: flex-start; gap: 8px;
+  padding: 10px 14px; border-radius: 8px;
+  background: #fffbeb; border: 1px solid #fde68a;
+  margin-bottom: 12px; flex-wrap: wrap;
+}
+.admin__note--admin { background: #eff6ff; border-color: #bfdbfe; }
+.admin__note-label  { font-size: 11px; font-weight: 700; color: #92400e; white-space: nowrap; font-family: var(--font-display,'Rajdhani',sans-serif); }
+.admin__note--admin .admin__note-label { color: #1d4ed8; }
+.admin__note-text   { font-size: 13px; color: #78350f; font-style: italic; }
+.admin__note--admin .admin__note-text  { color: #1e40af; }
+
+/* ── Card Actions ── */
+.admin__card-actions {
+  display: flex; align-items: center; gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border, #f1f5f9);
+  flex-wrap: wrap;
+}
+
+.admin__action-btn {
+  padding: 8px 18px; font-size: 12.5px;
+  font-family: var(--font-display, 'Rajdhani', sans-serif);
+  letter-spacing: 0.05em;
+}
+
+/* ── Delete Case Button — always visible, pushed to right ── */
+.admin__delete-case-btn {
+  margin-left: auto;
+  padding: 8px 18px;
+  font-size: 12.5px;
+  font-family: var(--font-display, 'Rajdhani', sans-serif);
+  letter-spacing: 0.05em;
+  background: var(--red-dim, #fee2e2);
+  color: var(--red, #dc2626);
+  border: 1.5px solid rgba(220, 38, 38, 0.3);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.admin__delete-case-btn:hover {
+  background: var(--red, #dc2626);
+  color: white;
+  border-color: var(--red, #dc2626);
+  box-shadow: 0 0 12px rgba(220, 38, 38, 0.3);
+}
+
+/* ── Modals ── */
+.admin__modal-overlay {
+  position: fixed; inset: 0; z-index: 9000;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(4px);
+  display: flex; align-items: center; justify-content: center; padding: 20px;
+}
+.admin__modal {
+  background: var(--bg-elevated, white);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 16px; padding: 32px;
+  width: 100%; max-width: 480px;
+  box-shadow: var(--shadow-lg);
+  animation: fadeUp 0.2s ease;
+}
+.admin__delete-icon  { font-size: 40px; margin-bottom: 12px; }
+.admin__modal-title  { font-family: var(--font-display,'Rajdhani',sans-serif); font-size: 20px; font-weight: 700; color: var(--text-bright, #0f172a); margin-bottom: 8px; letter-spacing: 0.03em; }
+.admin__modal-sub    { font-size: 14px; color: var(--text-secondary, #64748b); line-height: 1.6; }
+.admin__modal-textarea { resize: vertical; min-height: 80px; }
+.admin__modal-footer { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; }
+
+/* ── Responsive ── */
+@media (max-width: 780px) {
+  .admin__requester-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .admin__requester-grid { grid-template-columns: 1fr; }
+  .admin__card-actions   { flex-direction: column; align-items: stretch; }
+  .admin__delete-case-btn { margin-left: 0; text-align: center; }
+}
